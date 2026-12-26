@@ -1,0 +1,26 @@
+[project]
+name = "rag-chat-with-documents"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "TharinduKariyawasam03", email = "tharindukariyawasam.tds03@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "faiss-cpu>=1.16.1",
+    "langchain>=1.7.1",
+    "langchain-community>=0.4.2",
+    "langchain-google-genai>=4.6.1",
+    "langchain-groq>=1.2.1",
+    "langchain-text-splitters>=1.2.0",
+    "pypdf>=7.4.2",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+rag-chat-with-documents = "rag_chat_with_documents:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"

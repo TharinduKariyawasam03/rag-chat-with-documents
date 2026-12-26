@@ -1,0 +1,21 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# FAISS and embedding cache
+paper_index/
+embedding_cache.pkl
+
+# Private lecture PDFs
+data/
+
+# IDE
+.vscode/
